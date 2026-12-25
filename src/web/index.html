@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Planar explorer</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/web/main.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Planar explorer</h1>
+    <p id="summary">Reading…</p>
+    <button id="refresh" type="button">Refresh</button>
+  </header>
+  <div id="problem" role="alert" hidden></div>
+  <main>
+    <section class="drawing" aria-labelledby="map-title">
+      <h2 id="map-title" class="hidden-title">Map</h2>
+      <div id="drawing"></div>
+      <div id="empty" hidden>
+        <p><strong>No project is registered.</strong></p>
+        <p>A program that makes a project tells Planar of it (<code>planar project tell</code>).</p>
+        <p>By hand: <code>planar project add ID --folder PATH</code></p>
+      </div>
+      <div class="controls">
+        <button id="zoom-in" type="button" aria-label="Zoom in">+</button>
+        <button id="zoom-out" type="button" aria-label="Zoom out">−</button>
+        <button id="fit" type="button">Fit</button>
+      </div>
+      <ul class="legend" aria-label="Arrows point from a project to what it requires">
+        <li class="quiet">Arrow: requires</li>
+        <li><svg width="28" height="8" aria-hidden="true"><path class="edge tone-current" d="M0 4H28"/></svg> current</li>
+        <li><svg width="28" height="8" aria-hidden="true"><path class="edge tone-behind" d="M0 4H28"/></svg> behind</li>
+        <li><svg width="28" height="8" aria-hidden="true"><path class="edge tone-broken" d="M0 4H28"/></svg> broken</li>
+        <li><svg width="28" height="8" aria-hidden="true"><path class="edge tone-unknown" d="M0 4H28"/></svg> unknown</li>
+      </ul>
+    </section>
+    <aside id="details" aria-label="Selected project"></aside>
+    <nav aria-label="Lists">
+      <div class="tabs">
+        <button type="button" data-tab="projects" aria-pressed="true">Projects</button>
+        <button type="button" data-tab="links" aria-pressed="false">Links</button>
+        <button type="button" data-tab="flight" aria-pressed="false">In flight</button>
+      </div>
+      <input id="filter" type="search" aria-label="Filter the list" placeholder="Filter" autocomplete="off">
+      <div id="list"></div>
+    </nav>
+  </main>
+</body>
+</html>

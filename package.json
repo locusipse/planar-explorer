@@ -1,0 +1,29 @@
+{
+  "name": "planar-explorer",
+  "version": "0.1.0",
+  "description": "A local, read-only web page over Planar's registry of projects",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "planar-explorer": "dist/src/main.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "npm@11.21.3",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "lint": "biome check --error-on-warnings",
+    "format": "biome check --write",
+    "build": "node scripts/clean.mjs && tsc -p tsconfig.json && tsc -p tsconfig.web.json && node scripts/assets.mjs",
+    "test": "node scripts/test.mjs",
+    "check": "npm run typecheck && npm run lint && npm run build && npm test",
+    "start": "node dist/src/main.js"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "22.20.8",
+    "typescript": "7.1.2"
+  }
+}
