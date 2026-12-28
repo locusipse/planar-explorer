@@ -1,6 +1,7 @@
 # AGENTS.md
 
-Guidance for agents working in planar-explorer.
+Guidance for agents working in planar-explorer. This repository is public: see
+[Contributing](CONTRIBUTING.md) and the [MIT license](LICENSE).
 
 ## What this repository is
 

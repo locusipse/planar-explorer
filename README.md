@@ -8,15 +8,19 @@ opens in [Forma](https://github.com/locusipse/forma)'s viewer.
 
 ## Status
 
-2026-12-24. New, with no release yet. It needs a `planar` whose `map --json`
-prints the whole map; with an older one the page says so. Opening a project
-needs a `forma` as under [Requirements](#requirements).
+2026-12-28. New, with no release yet. It needs a `planar` whose `map --json`
+prints the whole map; with an older one the page says so. No Planar release has
+it yet (the latest is 0.1.0-native.11), and Forma 0.2.0 cannot open a project
+from the page, so until later releases build both from source
+([Requirements](#requirements)).
 
 ## Getting started
 
-Needs Node 22 or later. From a checkout:
+Needs Node 22 or later and `git`:
 
 ```sh
+git clone https://github.com/locusipse/planar-explorer
+cd planar-explorer
 npm ci
 npm run build
 node dist/src/main.js
@@ -49,6 +53,13 @@ explorer does not end a viewer started that way.
 
 The program named may be a wrapper script: the explorer signals the whole
 process group it starts.
+
+To build `planar` and `forma` from source, with Go installed, run `make build` in a checkout of
+[Planar](https://github.com/locusipse/planar), which writes `go-out/planar`,
+and `make build-explorer` in a checkout of
+[Forma](https://github.com/locusipse/forma) with
+[forma-explorer](https://github.com/locusipse/forma-explorer) checked out beside
+it, which writes `bin/forma`. Name each program with its setting above.
 
 Planar's own settings, such as `PLANAR_HOME`, apply: the `planar` it runs
 inherits the environment.
