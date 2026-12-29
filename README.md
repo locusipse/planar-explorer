@@ -8,11 +8,9 @@ opens in [Forma](https://github.com/locusipse/forma)'s viewer.
 
 ## Status
 
-2026-12-28. New, with no release yet. It needs a `planar` whose `map --json`
-prints the whole map; with an older one the page says so. No Planar release has
-it yet (the latest is 0.1.0-native.11), and Forma 0.2.0 cannot open a project
-from the page, so until later releases build both from source
-([Requirements](#requirements)).
+2026-12-28. Release 0.1.0. It needs Planar 0.2.0 or later; with an older one
+the page says so. Opening a project needs Forma 0.3.0 or later, as under
+[Requirements](#requirements).
 
 ## Getting started
 
