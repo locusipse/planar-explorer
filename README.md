@@ -8,7 +8,7 @@ opens in [Forma](https://github.com/locusipse/forma)'s viewer.
 
 ## Status
 
-YYYY-MM-DD. Release 0.1.0. It needs Planar 0.2.0 or later; with an older one
+2026-12-28. Release 0.1.0. It needs Planar 0.2.0 or later; with an older one
 the page says so. Opening a project needs Forma 0.3.0 or later, as under
 [Requirements](#requirements).
 
