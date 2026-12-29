@@ -14,7 +14,12 @@ the page says so. Opening a project needs Forma 0.3.0 or later, as under
 
 ## Getting started
 
-Needs Node 22 or later and `git`:
+Take the archive for your host (`darwin-arm64`, `linux-arm64` or
+`linux-x86_64`) from the
+[releases](https://github.com/locusipse/planar-explorer/releases), unpack it
+and run `bin/planar-explorer`; it brings its own Node.
+
+To build from source you need Node 22 or later and `git`:
 
 ```sh
 git clone https://github.com/locusipse/planar-explorer
@@ -52,7 +57,10 @@ explorer does not end a viewer started that way.
 The program named may be a wrapper script: the explorer signals the whole
 process group it starts.
 
-To build `planar` and `forma` from source, with Go installed, run `make build` in a checkout of
+Both have release binaries:
+[Planar](https://github.com/locusipse/planar/releases) 0.2.0 or later and
+[Forma](https://github.com/locusipse/forma/releases) 0.3.0 or later, which holds
+its viewer. To build them from source, with Go installed, run `make build` in a checkout of
 [Planar](https://github.com/locusipse/planar), which writes `go-out/planar`,
 and `make build-explorer` in a checkout of
 [Forma](https://github.com/locusipse/forma) with

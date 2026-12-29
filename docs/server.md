@@ -20,6 +20,7 @@ what planar or forma printed, or `""`.
 | 403           | The `Host` is not `127.0.0.1` or `localhost` with this port, the `Origin` is another, the request comes from another site, or a `POST` has no `Origin` |
 | 404, 405      | No such file or project; a method the route does not take                                                                                              |
 | 409           | The project's folder is not there                                                                                                                      |
+| 500           | Any other failure: `message` is `The explorer failed.`                                                                                                 |
 | 502           | planar or forma is missing, failed or answered something else                                                                                          |
 
 ## What it runs
